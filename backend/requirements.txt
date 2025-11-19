@@ -1,0 +1,15 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+pydantic==2.6.4
+SQLAlchemy==2.0.32
+python-dotenv==1.0.1
+psycopg2-binary==2.9.9
+httpx==0.27.2
+loguru==0.7.2
+
+# Optional AI / Cloud (install later as needed and compatible with your Python version)
+# langchain
+# transformers
+# sentencepiece
+# pinecone-client
+# boto3
